@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Landing Page</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.gif" alt="Logo">
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#stack">STACK</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#contacts">CONTACTS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="home" id="home">
+
+    <div class="my-name">
+      <h1>LANCE KERR DONAIRE</h1>
+
+      <p class = "p1">
+        A WEB DEVELOPER, A SINGER AND A VOLLEYBALL PLAYER, 
+        STUDYING IN OPOL COMMUNITY COLLEGE AND WELCOME 
+        TO MY WEBSITE
+      </p>
+
+      <button onclick="location.href='#about'">LETS GET STARTED ></button>
+    </div>  
+
+    <div class="image">
+      <img src="profile.jpg" alt="Profile Picture">
+    </div>
+
+  </section>
+  
+  <!-- MAIN SECTION -->
+  <section class="about" id="about">
+
+    <!-- LEFT TEXT -->
+    <div class="about-me">
+        <h2> About Me</h2>
+      <p>
+        I AM CURRENTLY A SECOND-YEAR BSIT STUDENT AT 
+        OPOL COMMUNITY COLLEGES AND AN ASPIRING 
+        GAME DEVELOPER, WEB DESIGNER
+      </p>
+
+      <button onclick="location.href='#contacts'">Contact Me ></button>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="about-img">
+      <img src="profile.jpg" alt="Profile Picture">
+    </div>
+
+  </section>
+
+<div>
+
+
+  <!-- MAIN CONTENT -->
+  <section class="stack" id="stack">
+    <h2>My Stack</h2>
+    <div class="stack-container">
+        <div class="stack-card">
+            <img src="html.png" alt="HTML">
+            <h3>HTML</h3>
+            <p>Markup language</p>
+        </div>
+        <div class="stack-card">
+            <img src="css.webp" alt="CSS">
+            <h3>CSS</h3>
+            <p>Styling web pages</p>
+        </div>
+        <div class="stack-card">
+            <img src="js.png" alt="JavaScript">
+            <h3>JavaScript</h3>
+            <p>Dynamic behavior</p>
+        </div>
+        <div class="stack-card">
+            <img src="react.png" alt="React">
+            <h3>React</h3>
+            <p>Frontend framework</p>
+        </div>
+        <!-- Add more stack cards as needed -->
+    </div>
+</section>
+
+
+      </div>
+   
+
+  </section>
+
+  <section class="services" id="services">
+    <h2>My Services</h2>
+    <div class="service-cards">
+        <div class="service-card">
+            <img src="webdev.jpg" alt="Service Icon">
+            <h3>Web Development</h3>
+            <p>Building responsive and modern websites.</p>
+        </div>
+        <div class="service-card">
+            <img src="backend.jpg" alt="Service Icon">
+            <h3>Backend Development</h3>
+            <p>Creating scalable and efficient server systems.</p>
+        </div>
+        <div class="service-card">
+            <img src="ui.jpg" alt="Service Icon">
+            <h3>UI/UX Design</h3>
+            <p>Designing beautiful and user-friendly interfaces.</p>
+        </div>
+    </div>
+</section>
+
+  </section>
+  <section class="contacts" id="contacts">
+    <h1>Contact Me</h1>
+    <p>Feel free to reach out to me for any inquiries or collaborations!</p>
+    <h4> Email: kerrdonaire@gmail.com</h4>
+    <h4> Phone: 09475205360 </h4>
+    <h4> Address: Molugan, El Salvador City, Misamis Oriental</h4>
+
+    <form>
+        <input name="name" type="text" placeholder="Your Name" required><br>
+        <input name="email" type="email" placeholder="Your Email" required> <br>
+        <textarea name="message" placeholder="Your Message" required></textarea><br>
+       <button onclick="myFunction()">Send Message</button>
+
+        <script>
+    function myFunction() {
+        const nameInput = document.querySelector('input[name="name"]').value.trim();
+        const emailInput = document.querySelector('input[name="email"]').value.trim();
+        const messageInput = document.querySelector('textarea[name="message"]').value.trim();
+        
+        if (messageInput === "") {
+            alert("Please input message");
+            return;
+        }
+        
+        if (nameInput === "" || emailInput === "") {
+            alert("Please fill in all fields");
+            return;
+        }
+        
+        alert("Message Sent Successfully!\n\nName: " + nameInput + "\nEmail: " + emailInput + "\nMessage: " + messageInput);
+    }
+</script>
+    </form>
+  </section>
+</body>
+</html>
